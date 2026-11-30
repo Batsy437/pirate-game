@@ -1,3 +1,7 @@
+[![make.fun · best-pirate-game-20261130-1000](https://make.fun/badge/best-pirate-game-20261130-1000.svg)](https://make.fun/bounty/best-pirate-game-20261130-1000?utm_source=github&utm_medium=readme&utm_campaign=best-pirate-game-20261130-1000)
+[![rank](https://make.fun/badge/best-pirate-game-20261130-1000/Batsy437/pirate-game/rank.svg)](https://make.fun/bounty/best-pirate-game-20261130-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-pirate-game-20261130-1000)
+[![reward](https://make.fun/badge/best-pirate-game-20261130-1000/Batsy437/pirate-game/reward.svg)](https://make.fun/bounty/best-pirate-game-20261130-1000?utm_source=github&utm_medium=readme&utm_campaign=best-pirate-game-20261130-1000)
+
 # Saltwind Corsairs
 
 A complete 2D pirate game that plays offline in a desktop browser. Sail a
